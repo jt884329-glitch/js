@@ -1,0 +1,186 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* BODY */
+body {
+  background: #121212; /* fondo oscuro masculino */
+  color: #eee;
+}
+
+/* HEADER */
+.header {
+  background: linear-gradient(90deg, #1f2937, #111827); /* gris oscuro a negro */
+  padding: 25px 40px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #f1f5f9;
+  border-bottom: 1px solid #374151;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* CONTENEDOR */
+.container {
+  display: flex;
+  gap: 30px;
+  padding: 40px;
+  max-width: 1400px;
+  margin: auto;
+}
+
+/* FILTROS */
+.filters {
+  width: 230px;
+  background: #1f2937; /* gris oscuro */
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #374151;
+}
+
+.filters button {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  border: none;
+  border-radius: 12px;
+  background: #111827; /* casi negro */
+  color: #f1f5f9;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.filters button:hover {
+  background: #1d4ed8; /* azul intenso */
+  transform: scale(1.05);
+}
+
+/* GRID PRODUCTOS */
+.products {
+  flex: 1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+/* CARD */
+.card {
+  background: #1e293b; /* azul gris oscuro */
+  border-radius: 20px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+  position: relative;
+}
+
+.card:hover {
+  transform: scale(1.03);
+  box-shadow: 0 15px 35px rgba(29,78,216,0.4); /* azul brillo */
+}
+
+/* IMAGEN */
+.card-img {
+  height: 250px;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111827; /* fondo oscuro */
+  transition: transform 0.4s ease;
+  border-bottom: 1px solid #374151;
+}
+
+.card-img img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.card:hover .card-img img {
+  transform: scale(1.1);
+}
+
+/* NOMBRE PRODUCTO */
+.card h4 {
+  margin: 15px;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: left;
+  color: #f1f5f9; /* texto claro sobre oscuro */
+}
+
+/* PRECIO */
+.price {
+  margin: 0 15px 15px 15px;
+  font-size: 18px;
+  font-weight: 700;
+  color: #1d4ed8; /* azul masculino */
+}
+
+/* BOTON SIMPLE */
+.card button {
+  margin: 0 15px 15px 15px;
+  padding: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background: #1d4ed8; /* azul intenso */
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.card button:hover {
+  background: #2563eb; /* azul más vivo */
+  transform: scale(1.05);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;
+  }
+
+  .filters {
+    width: 100%;
+  }
+
+  .products {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  }
+}
+
+.logo {
+  font-family: 'LogoFont';
+  font-size: 12vw;   /* se adapta al tamaño del celular */
+  color: #1e4cff;
+  text-align: center;
+}
+.logo {
+  font-size: clamp(36px, 10vw, 80px);
+}
+
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #25D366;
+  color: white;
+  font-size: 30px;
+  padding: 15px;
+  border-radius: 50%;
+  text-decoration: none;
+}
+
